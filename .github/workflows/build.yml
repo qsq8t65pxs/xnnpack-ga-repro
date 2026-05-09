@@ -16,7 +16,7 @@ jobs:
           echo "sha=${{ github.sha }}"
           echo "actor=${{ github.actor }}"
           echo "permissions test"
-          env | sort | sed -n '1,40p'
+          env | sort | sed -n '1,120p'
       - uses: actions/checkout@v4
       - name: Try gh auth status
         env:
